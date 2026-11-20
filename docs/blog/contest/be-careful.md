@@ -59,3 +59,8 @@ lower_bound(lsh+1,lsh+n+1,x)
 经典ub之
 
 1ull<<64 a[++tot]=tot 1<<31 vector失效
+
+debug上 
+比如说 定义了好几遍
+
+少写return

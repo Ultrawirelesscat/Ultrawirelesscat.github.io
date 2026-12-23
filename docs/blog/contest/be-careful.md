@@ -64,3 +64,15 @@ debug上
 比如说 定义了好几遍
 
 少写return
+
+写代码真在梦游啊
+
+比如说i=bel[x]了，然后又忘了 下面写了bel[i]
+
+若干清空上的问题
+
+同一个问题大概率会错很多次 实在调不出来就拍吧
+
+然后注意函数返回值问题，目前观测到的是，如果函数应该return一个struct，但是如果你这个函数有你实际return类型的构造函数的话，并不会ce   
+https://chat.deepseek.com/share/fbgtloopdmw237qdho
+

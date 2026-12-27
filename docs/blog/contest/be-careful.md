@@ -76,3 +76,4 @@ debug上
 然后注意函数返回值问题，目前观测到的是，如果函数应该return一个struct，但是如果你这个函数有你实际return类型的构造函数的话，并不会ce   
 https://chat.deepseek.com/share/fbgtloopdmw237qdho
 
+写>=还是>之类的时候要过过脑子！

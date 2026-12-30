@@ -77,3 +77,5 @@ debug上
 https://chat.deepseek.com/share/fbgtloopdmw237qdho
 
 写>=还是>之类的时候要过过脑子！
+
+初值设对了吗？？？！！！
